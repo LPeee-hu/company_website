@@ -87,7 +87,7 @@ Service providers:
 | Supabase | Database, authentication, file storage and server functions, hosted in Frankfurt, Germany (EU) | Account data, content, files, technical logs |
 | Google (Firebase Cloud Messaging) | Delivery of push notifications | Device token, notification content, technical identifiers |
 | Apple (Push Notification service) | Delivery of push notifications on Apple devices | Device token, notification content |
-| Google (Fonts and web components) | Fonts on public link pages; technical components of the web app | IP address and technical data |
+| Google (web components) | Technical components of the web app | IP address and technical data |
 | Brevo | Sending account emails | Email address, message content |
 | GitHub (GitHub Pages) | Hosting of our website, including public link pages | IP address and technical data of visitors |
 

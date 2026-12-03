@@ -87,7 +87,7 @@ Szolgáltatók:
 | Supabase | Adatbázis, hitelesítés, fájltárolás és szerverfunkciók; tárhely: Frankfurt, Németország (EU) | Fiókadatok, tartalom, fájlok, technikai naplók |
 | Google (Firebase Cloud Messaging) | Push értesítések kézbesítése | Eszköztoken, az értesítés tartalma, technikai azonosítók |
 | Apple (Push Notification service) | Push értesítések kézbesítése Apple eszközökre | Eszköztoken, az értesítés tartalma |
-| Google (Fonts és webes összetevők) | Betűtípusok a nyilvános linkoldalakon; a webalkalmazás technikai összetevői | IP-cím és technikai adatok |
+| Google (webes összetevők) | A webalkalmazás technikai összetevői | IP-cím és technikai adatok |
 | Brevo | Fiókhoz kapcsolódó e-mailek küldése | E-mail-cím, a levél tartalma |
 | GitHub (GitHub Pages) | A weboldalunk tárhelye, a nyilvános linkoldalakkal együtt | A látogatók IP-címe és technikai adatai |
 

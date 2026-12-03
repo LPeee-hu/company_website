@@ -54,7 +54,7 @@ Kód: `/Users/lpeee/Development/task_2`
 | Állítás | Forrás |
 |---|---|
 | Nincs analitika, süti, űrlap a weboldalon | `src/` átnézése (`Base.astro`, komponensek) |
-| Megosztott oldal: Supabase hívás, Google Fonts | `public/s/index.html`, `public/s/share.js` |
+| Megosztott oldal: Supabase hívás; a betűk saját tárhelyről (`public/s/fonts/`, 2026-12-03) | `public/s/index.html`, `public/s/share.js` |
 | Webapp: CanvasKit a gstatic.com-ról | `public/zumi/app/flutter_bootstrap.js` |
 | E-mail-továbbítás: ImprovMX | `dig MX lpwave.hu` |
 

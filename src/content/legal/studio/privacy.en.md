@@ -20,7 +20,7 @@ This policy covers the **lpwave.hu website** and **messages you send to us**. Ou
 We use **no analytics, no advertising and no tracking cookies** on this website, and the website has no registration or contact form.
 
 - **Hosting:** the website is hosted on GitHub Pages. GitHub receives technical data such as your IP address, browser details and the time of the request in order to deliver and protect the pages.
-- **Shared countdown pages** (lpwave.hu/s/…): they load the shared content from our database provider (Supabase, Frankfurt, Germany) and fonts from Google Fonts, so these providers receive your IP address. If you report a link, we store the reason you enter. See the [Zumi Privacy Policy](/zumi/privacy/).
+- **Shared countdown pages** (lpwave.hu/s/…): they load the shared content from our database provider (Supabase, Frankfurt, Germany), so this provider receives your IP address. If you report a link, we store the reason you enter. See the [Zumi Privacy Policy](/zumi/privacy/).
 - **Zumi web app** (lpwave.hu/zumi/app/): it stores your sign-in session and settings in your browser's local storage, which is necessary for it to work, and loads technical components from Google's servers. See the [Zumi Privacy Policy](/zumi/privacy/).
 
 ## 4. When You Contact Us

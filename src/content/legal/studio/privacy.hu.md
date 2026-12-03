@@ -20,7 +20,7 @@ A **lpwave.hu weboldalra** és a **nekünk küldött üzenetekre**. Az alkalmaz�
 A weboldalon **nincs analitika, reklám vagy követő süti**, és nincs regisztráció vagy kapcsolati űrlap.
 
 - **Tárhely:** a weboldal a GitHub Pages szolgáltatáson fut. A GitHub technikai adatokat (például IP-cím, böngészőadatok, a kérés időpontja) kap az oldalak kiszolgálásához és védelméhez.
-- **Megosztott visszaszámláló-oldalak** (lpwave.hu/s/…): a megosztott tartalmat az adatbázis-szolgáltatónktól (Supabase, Frankfurt, Németország), a betűtípusokat a Google Fonts szolgáltatásból töltik be, ezért ezek megkapják az IP-címedet. Ha bejelentesz egy linket, eltároljuk a beírt indokot. Lásd a [Zumi tájékoztatót](/hu/zumi/privacy/).
+- **Megosztott visszaszámláló-oldalak** (lpwave.hu/s/…): a megosztott tartalmat az adatbázis-szolgáltatónktól (Supabase, Frankfurt, Németország) töltik be, ezért ez a szolgáltató megkapja az IP-címedet. Ha bejelentesz egy linket, eltároljuk a beírt indokot. Lásd a [Zumi tájékoztatót](/hu/zumi/privacy/).
 - **Zumi webalkalmazás** (lpwave.hu/zumi/app/): a működéséhez szükséges belépési munkamenetet és beállításokat a böngésződ helyi tárhelyén tárolja, és technikai összetevőket tölt be a Google szervereiről. Lásd a [Zumi tájékoztatót](/hu/zumi/privacy/).
 
 ## 4. Ha írsz nekünk

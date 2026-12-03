@@ -1,4 +1,21 @@
 /* s/share.css – zumi megosztási oldal („C” irány: tipográfia, egy narancs akcent) */
+
+/* Saját tárhelyről kiszolgált betűk (OFL, lásd fonts/) – a látogató IP-címe
+   nem jut el harmadik félhez. */
+@font-face {
+    font-family: 'DM Sans';
+    src: url('fonts/DMSans.ttf') format('truetype');
+    font-weight: 100 1000;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Bricolage Grotesque';
+    src: url('fonts/BricolageGrotesque.ttf') format('truetype');
+    font-weight: 200 800;
+    font-stretch: 75% 100%;
+    font-display: swap;
+}
+
 :root {
     --canvas: #FBFBFC;
     --surface: #FFFFFF;

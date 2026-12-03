@@ -48,9 +48,10 @@ export const products: Product[] = [
       hu: 'A Zumi egy helyen egyesíti a házi teendőket, a kiadásokat és a naptárakat – egyszerű, játékos felületen.',
     },
     platforms: ['iOS', 'Android', 'Web'],
-    visual: 'wordmark',
+    visual: 'screenshots',
     web: '/zumi/app/',
     detail: true,
+    shots: [2, 1, 4],
   },
 ];
 

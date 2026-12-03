@@ -84,6 +84,9 @@ const seo = { title: `${p.name} – ${p.tagline[locale]}`, desc: p.intro[locale]
         <thead><tr><th></th><th>{u.free}</th><th>{u.pro}</th></tr></thead>
         <tbody>{p.plans.rows.map((r) => <tr><td>{r.label[locale]}</td><td>{r.free[locale]}</td><td>{r.pro[locale]}</td></tr>)}</tbody>
       </table>}
+      {p.pricing && <ul class="pricing reveal">
+        {p.pricing.map((x) => <li><h3>{x.title[locale]}</h3><p>{x.desc[locale]}</p></li>)}
+      </ul>}
       <div class="cta-row reveal">
         <span class="soon">{u.soon}</span>
         <span class="built"><span class="label">{u.built}</span> {p.tech.join(' · ')}</span>
@@ -136,6 +139,10 @@ const seo = { title: `${p.name} – ${p.tagline[locale]}`, desc: p.intro[locale]
   .plans { width:100%; max-width:640px; border-collapse:collapse; margin: var(--space-3) 0; }
   .plans th, .plans td { text-align:left; padding:.8rem 0; border-bottom:1px solid var(--border); }
   .plans th { font-size: var(--fs-label); letter-spacing:.1em; text-transform:uppercase; color: var(--text-2); }
+  .pricing { list-style:none; padding:0; margin: var(--space-3) 0; display:grid; grid-template-columns:repeat(2,1fr); gap: var(--space-3); max-width:760px; }
+  .pricing li { border:1px solid var(--border); border-radius:16px; padding: var(--space-3); background: var(--surface); }
+  .pricing h3 { font-size:1.3rem; font-weight:800; margin:0 0 .3rem; }
+  .pricing p { color: var(--text-2); margin:0; }
   .cta-row { display:flex; gap: var(--space-4); align-items:center; flex-wrap:wrap; margin-top: var(--space-4); }
   .soon { display:inline-block; border:1.5px dashed var(--border); border-radius:999px; padding:.7rem 1.4rem; color: var(--text-2); }
   .built { color: var(--text-2); }
@@ -145,7 +152,7 @@ const seo = { title: `${p.name} – ${p.tagline[locale]}`, desc: p.intro[locale]
   .next a:hover { color: var(--accent); }
 
   @media (max-width: 860px) {
-    .hero-grid, .feat, .story, .steps { grid-template-columns:1fr; gap: var(--space-3); }
+    .hero-grid, .feat, .story, .steps, .pricing { grid-template-columns:1fr; gap: var(--space-3); }
     .feat.flip > :first-child { order:0; }
     .hp1, .hp0, .hp2 { transform:none; }
     .hero-phones { grid-template-columns:repeat(3,1fr); }

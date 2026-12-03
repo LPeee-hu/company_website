@@ -24,6 +24,7 @@ export interface ProjectData {
   extras: Record<Locale, string[]>;
   platforms: string[];
   plans?: { rows: PlanRow[] }; // csak ott, ahol van Free/Pro bontás
+  pricing?: { title: L10n; desc: L10n }[]; // előfizetéses termékeknél (pl. próba + előfizetés)
 }
 
 export const projectUi = {

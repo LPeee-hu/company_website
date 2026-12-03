@@ -17,11 +17,14 @@ Open the account menu → **Account & family** → **Delete Account**. You can c
 - Your account, profile and profile picture
 - Your private data (such as private tasks, shopping lists, finances)
 - Your public countdown links
+- Your support messages
 - If you are the only member of your family: the family and all its data
 
 ## What stays with your family
 
 If your family has other members, data you shared with them stays with the family, but it is no longer linked to you. Family financial records created by a child account are deleted.
+
+Subscription transaction records may be kept without a link to your account. Details: [Privacy Policy](/zumi/privacy/).
 
 ## Subscriptions
 

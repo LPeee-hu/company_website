@@ -38,4 +38,10 @@ const backHref = product ? href(locale, product.detail ? `${product.id}/` : '#pr
   .prose :global(blockquote) { margin: var(--space-2) 0; padding: .8rem 1.1rem; border-left: 3px solid var(--accent); background: var(--surface); border-radius: 0 12px 12px 0; }
   .prose :global(blockquote p) { margin: 0; }
   .prose :global(a) { color: var(--accent); }
+  .prose :global(table) { width: 100%; border-collapse: collapse; margin: var(--space-2) 0; font-size: .95rem; }
+  .prose :global(th), .prose :global(td) { text-align: left; vertical-align: top; padding: .55rem .6rem; border-bottom: 1px solid var(--border); overflow-wrap: break-word; hyphens: auto; }
+  @media (max-width: 560px) {
+    .prose :global(table) { table-layout: fixed; font-size: .82rem; }
+    .prose :global(th), .prose :global(td) { padding: .45rem .3rem; }
+  }
 </style>

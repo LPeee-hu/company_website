@@ -1,24 +1,31 @@
 ---
 title: "Delete Account – Zumi"
-updated: ""
+updated: "Last updated: December 3, 2026"
 ---
 
-> **This action is permanent.** Once your account is deleted, all your data will be permanently removed and cannot be recovered.
-
-We're sorry to see you go. Please review the information below before requesting account deletion.
-
-## Data that will be deleted
-
-- Your profile and account information
-- All tasks and chore history
-- Calendar events and schedules
-- Financial records and budgets
-- Family connections and shared data
-- All app settings and preferences
+> **Deletion cannot be undone** once it has been carried out.
 
 ## Delete in the app
 
-Settings → Account → Delete Account
+Open the account menu → **Account & family** → **Delete Account**. You can choose:
+
+- **30-day delayed deletion:** you can cancel the request within 30 days.
+- **Immediate deletion:** your account is deleted right away. For security you need to have signed in recently.
+
+## What is deleted
+
+- Your account, profile and profile picture
+- Your private data (such as private tasks, shopping lists, finances)
+- Your public countdown links
+- If you are the only member of your family: the family and all its data
+
+## What stays with your family
+
+If your family has other members, data you shared with them stays with the family, but it is no longer linked to you. Family financial records created by a child account are deleted.
+
+## Subscriptions
+
+Deleting your account **does not cancel an active subscription**. Cancel it in your App Store or Google Play account settings.
 
 ## Or request deletion by email
 
